@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering"
+  short_description: "Opinionated engineering principles for designing, building and reviewing software"
+  default_prompt: "Use $engineering on this."
