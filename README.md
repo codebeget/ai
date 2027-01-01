@@ -1,8 +1,8 @@
 # ai
 
-Personal AI setup: one repo that vendors the skill packs from Danny, Josh, and Poteto.
+Personal AI setup: one repo that vendors the skill packs from Danny, Josh, and Poteto, plus copy-paste prompts.
 
-Each pack stays in its own folder so licenses, docs, and install paths stay intact. Skill names do not collide across the three packs.
+Each pack stays in its own folder so licenses, docs, and install paths stay intact. Skill names do not collide across the three packs. Short copy-paste prompts live in [`Prompt Collections.md`](./Prompt%20Collections.md). Longer attributed sets live in [`prompts/`](./prompts/).
 
 ## Sources
 
@@ -12,6 +12,8 @@ Each pack stays in its own folder so licenses, docs, and install paths stay inta
 | [`jpp/`](./jpp/) | [joshp123/jjpstack](https://github.com/joshp123/jjpstack) | `26ce3a8` |
 | [`poteto/`](./poteto/) | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan | `3f7f415` from [cursor/plugins](https://github.com/cursor/plugins) |
 | [`skills/`](./skills/) | Local project skills from [Lauren Tan](https://x.com/poteto/status/2137630422595231887) | this repo |
+| [`Prompt Collections.md`](./Prompt%20Collections.md) | Copy-paste prompt list kept in this repo | this repo |
+| [`prompts/`](./prompts/) | Attributed prompt collections | see [`prompts/README.md`](./prompts/README.md) |
 
 The local `poteto` checkout was the full Cursor plugins marketplace. This repo keeps pstack, which is Poteto's skill pack. Marketplace `third_party` integrations are left out.
 
@@ -49,6 +51,12 @@ Local project skills. See [`skills/README.md`](./skills/README.md). Kept outside
 
 From [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887).
 
+## prompts
+
+Copy-paste prompts. The short list is [`Prompt Collections.md`](./Prompt%20Collections.md). Attributed sets are in [`prompts/README.md`](./prompts/README.md).
+
+- [`marko-marinovic`](./prompts/marko-marinovic/) — six codebase-audit prompts from [Marko Marinovic](https://x.com/markomarinovic/status/2136861596882231364), quoting [Theo's Codex usage-reset thread](https://x.com/theo/status/2136636796620476845). Run all six read-only, then give every finding to a second agent whose only job is to prove it can't happen.
+
 ## Install
 
 Copy a skill folder into the skills directory for the agent you use. Examples:
@@ -73,6 +81,8 @@ Claude Code can also install the upstream packs:
 ```
 
 jjpstack's own README has the Claude Code hooks and T3 setup steps.
+
+Prompts are markdown. Open the file and paste it into the agent. For Marko's set, start with [`prompts/marko-marinovic/README.md`](./prompts/marko-marinovic/README.md).
 
 ## Licenses
 
