@@ -2,7 +2,7 @@
 
 Personal AI setup: one repo that vendors the skill packs from Danny, Josh, and Poteto, plus copy-paste prompts.
 
-Each pack stays in its own folder so licenses, docs, and install paths stay intact. Skill names do not collide across the three packs. Prompts live in [`prompts/`](./prompts/).
+Each pack stays in its own folder so licenses, docs, and install paths stay intact. Skill names do not collide across the three packs. Short copy-paste prompts live in [`Prompt Collections.md`](./Prompt%20Collections.md). Longer attributed sets live in [`prompts/`](./prompts/).
 
 ## Sources
 
@@ -11,7 +11,9 @@ Each pack stays in its own folder so licenses, docs, and install paths stay inta
 | [`danny/`](./danny/) | [DannyMac180/skills](https://github.com/DannyMac180/skills) | `02d6036` |
 | [`jpp/`](./jpp/) | [joshp123/jjpstack](https://github.com/joshp123/jjpstack) | `26ce3a8` |
 | [`poteto/`](./poteto/) | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan | `3f7f415` from [cursor/plugins](https://github.com/cursor/plugins) |
-| [`prompts/`](./prompts/) | Copy-paste prompts collected in this repo | see [`prompts/README.md`](./prompts/README.md) |
+| [`skills/`](./skills/) | Local project skills from [Lauren Tan](https://x.com/poteto/status/2137630422595231887) | this repo |
+| [`Prompt Collections.md`](./Prompt%20Collections.md) | Copy-paste prompt list kept in this repo | this repo |
+| [`prompts/`](./prompts/) | Attributed prompt collections | see [`prompts/README.md`](./prompts/README.md) |
 
 The local `poteto` checkout was the full Cursor plugins marketplace. This repo keeps pstack, which is Poteto's skill pack. Marketplace `third_party` integrations are left out.
 
@@ -39,9 +41,19 @@ pstack by Lauren Tan. MIT. See [`poteto/README.md`](./poteto/README.md).
 
 Start with `setup-pstack` and `poteto-mode`. The rest of the pack covers architecture, verification, review, writing, and the principle skills those modes call.
 
+## skills
+
+Local project skills. See [`skills/README.md`](./skills/README.md). Kept outside [`poteto/`](./poteto/) so the vendored pstack snapshot stays intact.
+
+- `design-principles` — durable principles used to make decisions
+- `project-goals` — how to measure success of the overall project and its subsystems
+- `empirical-research` — research new asks and ideas against those principles, goals, and existing skills, empirically checked
+
+From [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887).
+
 ## prompts
 
-Copy-paste prompts. See [`prompts/README.md`](./prompts/README.md).
+Copy-paste prompts. The short list is [`Prompt Collections.md`](./Prompt%20Collections.md). Attributed sets are in [`prompts/README.md`](./prompts/README.md).
 
 - [`marko-marinovic`](./prompts/marko-marinovic/) — six codebase-audit prompts from [Marko Marinovic](https://x.com/markomarinovic/status/2136861596882231364), quoting [Theo's Codex usage-reset thread](https://x.com/theo/status/2136636796620476845). Run all six read-only, then give every finding to a second agent whose only job is to prove it can't happen.
 
@@ -55,6 +67,9 @@ mkdir -p "$HOME/.agents/skills"
 cp -R danny/prompt-audit "$HOME/.agents/skills/"
 cp -R jpp/skills/better "$HOME/.agents/skills/"
 cp -R poteto/skills/poteto-mode "$HOME/.agents/skills/"
+cp -R skills/design-principles "$HOME/.agents/skills/"
+cp -R skills/project-goals "$HOME/.agents/skills/"
+cp -R skills/empirical-research "$HOME/.agents/skills/"
 ```
 
 Claude Code can also install the upstream packs:
