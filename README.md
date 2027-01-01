@@ -11,7 +11,7 @@ Each pack stays in its own folder so licenses, docs, and install paths stay inta
 | [`danny/`](./danny/) | [DannyMac180/skills](https://github.com/DannyMac180/skills) | `02d6036` |
 | [`jpp/`](./jpp/) | [joshp123/jjpstack](https://github.com/joshp123/jjpstack) | `26ce3a8` |
 | [`poteto/`](./poteto/) | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan | `3f7f415` from [cursor/plugins](https://github.com/cursor/plugins) |
-| [`skills/`](./skills/) | Local project skills from [Lauren Tan](https://x.com/poteto/status/2137630422595231887) | this repo |
+| [`skills/`](./skills/) | Local project skills from [Lauren Tan](https://x.com/poteto/status/2137630422595231887), plus [Jane Street's socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | this repo |
 | [`Prompt Collections.md`](./Prompt%20Collections.md) | Copy-paste prompt list kept in this repo | this repo |
 | [`prompts/`](./prompts/) | Attributed prompt collections | see [`prompts/README.md`](./prompts/README.md) |
 
@@ -51,6 +51,10 @@ Local project skills. See [`skills/README.md`](./skills/README.md). Kept outside
 
 From [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887).
 
+- `socratic-tutor` — strict Socratic tutoring: diagnostic, skill map with levels 0-5, one question at a time, spaced review, and a final assessment
+
+From [Jane Street](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor). MIT. The skill text is copied verbatim.
+
 ## prompts
 
 Copy-paste prompts. The short list is [`Prompt Collections.md`](./Prompt%20Collections.md). Attributed sets are in [`prompts/README.md`](./prompts/README.md).
@@ -71,6 +75,7 @@ cp -R poteto/skills/poteto-mode "$HOME/.agents/skills/"
 cp -R skills/design-principles "$HOME/.agents/skills/"
 cp -R skills/project-goals "$HOME/.agents/skills/"
 cp -R skills/empirical-research "$HOME/.agents/skills/"
+cp -R skills/socratic-tutor "$HOME/.agents/skills/"
 ```
 
 Claude Code can also install the upstream packs:
@@ -92,3 +97,4 @@ Each pack keeps its original MIT license:
 - [`danny/LICENSE`](./danny/LICENSE) — Dan McAteer
 - [`jpp/LICENSE`](./jpp/LICENSE) — joshp123
 - [`poteto/LICENSE`](./poteto/LICENSE) — Lauren Tan
+- [`skills/socratic-tutor/LICENSE.md`](./skills/socratic-tutor/LICENSE.md) — Jane Street Group, LLC

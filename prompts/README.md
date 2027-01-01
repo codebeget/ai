@@ -11,5 +11,5 @@ The short mixed list is [`Prompt Collections.md`](../Prompt%20Collections.md).
 
 Related sources already on `main`:
 
-- [`skills/`](../skills/) — local project skills from [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887): `design-principles`, `project-goals`, and `empirical-research`
+- [`skills/`](../skills/) — local project skills: `design-principles`, `project-goals`, and `empirical-research` from [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887), plus [`socratic-tutor`](../skills/socratic-tutor/SKILL.md) from [Jane Street](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor)
 - [`Prompt Collections.md`](../Prompt%20Collections.md) — additional copy-paste prompts kept at the repo root
