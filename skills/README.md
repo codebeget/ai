@@ -1,12 +1,14 @@
 # Project skills
 
+Skills kept in this folder, outside the vendored packs, so those snapshots stay intact.
+
+## Lauren Tan
+
 Three elemental project skills from [Lauren Tan (@poteto)](https://x.com/poteto). They live here, outside [`poteto/`](../poteto/), so the vendored pstack snapshot stays intact.
 
 Source: [i've been enjoying using these 3 skills in my new project](https://x.com/poteto/status/2137630422595231887) (28 Dec 2026).
 
 Lauren has not published the skill files. These `SKILL.md` files are written from her descriptions so the three commands work as reusable project skills.
-
-## Skills
 
 | Skill | Use it when |
 |---|---|
@@ -21,6 +23,16 @@ Copy all three into the project (or into your user skills directory). They share
 
 Stay in the loop while those files are being fleshed out. After they are filled in and eval'd, agents can use them to decide.
 
+## Jane Street
+
+[`socratic-tutor`](./socratic-tutor/SKILL.md) from [Jane Street](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor). MIT. Copyright (c) 2026 Jane Street Group, LLC. See [`socratic-tutor/LICENSE.md`](./socratic-tutor/LICENSE.md).
+
+The `SKILL.md` is copied verbatim. Jane Street asks that copies keep the original text.
+
+| Skill | Use it when |
+|---|---|
+| [`/socratic-tutor`](./socratic-tutor/SKILL.md) | You explicitly ask to be taught, quizzed, or drilled to mastery on a topic. |
+
 ## Install
 
 Copy each skill folder into the skills directory for the agent you use:
@@ -30,6 +42,7 @@ mkdir -p "$HOME/.agents/skills"
 cp -R skills/design-principles "$HOME/.agents/skills/"
 cp -R skills/project-goals "$HOME/.agents/skills/"
 cp -R skills/empirical-research "$HOME/.agents/skills/"
+cp -R skills/socratic-tutor "$HOME/.agents/skills/"
 ```
 
 For a single project, copy the same folders into `.agents/skills/` or `.cursor/skills/` in that repo.
@@ -40,6 +53,7 @@ Then invoke:
 /design-principles
 /project-goals
 /empirical-research should we add a plugin system?
+/socratic-tutor teach me how TCP congestion control works
 ```
 
 ## Source post
