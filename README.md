@@ -11,6 +11,7 @@ Each pack stays in its own folder so licenses, docs, and install paths stay inta
 | [`danny/`](./danny/) | [DannyMac180/skills](https://github.com/DannyMac180/skills) | `02d6036` |
 | [`jpp/`](./jpp/) | [joshp123/jjpstack](https://github.com/joshp123/jjpstack) | `26ce3a8` |
 | [`poteto/`](./poteto/) | [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan | `3f7f415` from [cursor/plugins](https://github.com/cursor/plugins) |
+| [`skills/`](./skills/) | Local project skills from [Lauren Tan](https://x.com/poteto/status/2137630422595231887) | this repo |
 | [`prompts/`](./prompts/) | Copy-paste prompts collected in this repo | see [`prompts/README.md`](./prompts/README.md) |
 
 The local `poteto` checkout was the full Cursor plugins marketplace. This repo keeps pstack, which is Poteto's skill pack. Marketplace `third_party` integrations are left out.
@@ -39,6 +40,16 @@ pstack by Lauren Tan. MIT. See [`poteto/README.md`](./poteto/README.md).
 
 Start with `setup-pstack` and `poteto-mode`. The rest of the pack covers architecture, verification, review, writing, and the principle skills those modes call.
 
+## skills
+
+Local project skills. See [`skills/README.md`](./skills/README.md). Kept outside [`poteto/`](./poteto/) so the vendored pstack snapshot stays intact.
+
+- `design-principles` — durable principles used to make decisions
+- `project-goals` — how to measure success of the overall project and its subsystems
+- `empirical-research` — research new asks and ideas against those principles, goals, and existing skills, empirically checked
+
+From [Lauren Tan (@poteto)](https://x.com/poteto/status/2137630422595231887).
+
 ## prompts
 
 Copy-paste prompts. See [`prompts/README.md`](./prompts/README.md).
@@ -55,6 +66,9 @@ mkdir -p "$HOME/.agents/skills"
 cp -R danny/prompt-audit "$HOME/.agents/skills/"
 cp -R jpp/skills/better "$HOME/.agents/skills/"
 cp -R poteto/skills/poteto-mode "$HOME/.agents/skills/"
+cp -R skills/design-principles "$HOME/.agents/skills/"
+cp -R skills/project-goals "$HOME/.agents/skills/"
+cp -R skills/empirical-research "$HOME/.agents/skills/"
 ```
 
 Claude Code can also install the upstream packs:
