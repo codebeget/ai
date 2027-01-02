@@ -61,6 +61,7 @@ Copy-paste prompts. The short list is [`Prompt Collections.md`](./Prompt%20Colle
 
 - [`marko-marinovic`](./prompts/marko-marinovic/) — six codebase-audit prompts from [Marko Marinovic](https://x.com/markomarinovic/status/2136861596882231364), quoting [Theo's Codex usage-reset thread](https://x.com/theo/status/2136636796620476845). Run all six read-only, then give every finding to a second agent whose only job is to prove it can't happen.
 - [`trq212`](./prompts/trq212/) — anti-slop prompt from [Thariq (@trq212)](https://x.com/trq212/status/2136923689232855137). While implementing, keep a running list of taste and design decisions that weren't in the original prompt, then output them with the other options considered.
+- [`miles-deutscher`](./prompts/miles-deutscher/) — ten prompts collected by [Miles Deutscher (@milesdeutscher)](https://x.com/milesdeutscher/status/2139145956973301949) from Lauren Tan, Tobi Lütke, Andrej Karpathy, Marc Andreessen, Thariq, Boris Cherny, Brian Armstrong (via Paul Graham), and Ethan Mollick. The slides only number the prompts; the titles in this repo were added for the collection.
 
 ## Install
 
@@ -88,7 +89,7 @@ Claude Code can also install the upstream packs:
 
 jjpstack's own README has the Claude Code hooks and T3 setup steps.
 
-Prompts are markdown. Open the file and paste it into the agent. For Marko's set, start with [`prompts/marko-marinovic/README.md`](./prompts/marko-marinovic/README.md). For Thariq's prompt, start with [`prompts/trq212/taste-and-design-decisions.md`](./prompts/trq212/taste-and-design-decisions.md).
+Prompts are markdown. Open the file and paste it into the agent. For Marko's set, start with [`prompts/marko-marinovic/README.md`](./prompts/marko-marinovic/README.md). For Thariq's prompt, start with [`prompts/trq212/taste-and-design-decisions.md`](./prompts/trq212/taste-and-design-decisions.md). For Miles Deutscher's set, start with [`prompts/miles-deutscher/README.md`](./prompts/miles-deutscher/README.md).
 
 ## Licenses
 
