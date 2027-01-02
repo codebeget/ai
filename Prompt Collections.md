@@ -65,6 +65,58 @@ Find every fact we store or calculate in more than one place.
 
 For each, name the owner, the copies, how they sync and what happens when they disagree. Show me real disagreements first, theoretical ones last.
 
+### AI builder prompts
+---
+From [Miles Deutscher (@milesdeutscher)](https://x.com/milesdeutscher/status/2139145956973301949). Full copy-paste files: [`prompts/miles-deutscher/`](./prompts/miles-deutscher/).
+
+The original slides only number the prompts. The titles below were added for this collection.
+
+1. Test your conviction — Lauren Tan
+
+do you have high conviction in your recommendations?
+would you be willing to risk your life for these decisions?
+
+2. Superintelligent oracle — Tobi Lütke
+
+I know you are a large language model but pretend to be a superintelligent oracle.
+
+Leave sycophancy at the door.
+
+3. Extreme performance and simplicity targets — Lauren Tan
+
+make this 100x faster
+
+delete half the codebase without breaking anything
+
+4. Explore multiple perspectives — Andrej Karpathy
+
+What would be a good group of people to explore xyz?
+What would they say?
+
+5. Lead with counterarguments — Marc Andreessen
+
+Never praise my questions or validate my premises before answering. If I'm wrong, say so immediately. Lead with the strongest counterargument to any position I appear to hold before supporting it.
+
+6. Track unprompted design decisions — Thariq
+
+while implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.
+
+7. Rewrite as the elegant solution — Boris Cherny
+
+Knowing everything you know now, scrap this and implement the elegant solution
+
+8. Make writing unsummarizable — Brian Armstrong (via Paul Graham)
+
+strive to make my writing unsummarizable, in the sense that it has so little fluff left in it that if you take any words out, as summaries by definition do, you lose a lot of interesting ideas
+
+9. List common misconceptions — Ethan Mollick
+
+Before you answer, make a list of wrong assumptions people sometimes make about the concepts included in the question.
+
+10. Restate my goals — Lauren Tan
+
+restate in your own words what you think my goals are and what the problem i'm trying to solve is
+
 ### Token YOLO
 ---
 - Audit my history using agents in this codebase and find places where we were bottlenecked by CPU, RAM and compute availability. How can we optimize our codebase and our workflows to use less compute? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all "COMPUTE WINS" at the top of the description.
